@@ -1,0 +1,33 @@
+def arithematic_operations():
+
+    print("arithetic operations to perform:\n1.addition\n2.subtraction\n3.multiplication\n4.division\n5.modulus")
+
+    choice=int(input("enter your choice: "))
+    a=int(input("enter first number"))
+    b=int(input("enter second choice"))
+
+    if choice==1:
+        addition=a+b
+        print(f"addition: {addition}")
+
+    elif choice==2:
+        subtraction=a-b
+        print(f"subtraction: {subtraction}")
+
+    elif choice==3:
+        multiplication=a*b
+        print(f"multiplication: {multiplication}")
+
+    elif choice==4:
+        division=a/b
+        print(f"division: {division}")
+
+    elif choice==5:
+        modulus=a%b
+        print(f"modulus: {modulus}")
+
+    else:
+        print("invalid choice")
+
+arithematic_operations()
+

@@ -1,0 +1,53 @@
+tasks=[]
+
+while True:
+    print("\n1.add\n2.remove\n3.update\n4.view\5.sort\n6.exit")
+
+    choice=int(input("enter your choice:"))
+
+    if choice==1:
+        name=input("task name:")
+        priority=input("priority(HIGH\MED\LOW):").upper()
+        tasks.append((name,priority))
+        print("task added")
+
+    elif choice==2:
+        name=input("task name:")
+        for task in tasks:
+            if task[0]==name:
+                tasks.remove(task)
+                break
+            else:
+                print("task not found")
+
+    elif choice==3:
+        name=input("task name:")
+        for i in range(len(tasks)):
+            if tasks[i][0]==name:
+                new_name=input("task name:")
+                new_priority=input("priority(HIGH\MED\LOW):").upper()
+                tasks[i]=(new_name,new_priority)
+                print("task updated")
+                break
+            else:
+                print("task not found")
+        
+    elif choice==4:
+            for i in range(len(tasks)):
+                print(f"name:{tasks[i][0]} , priority:{tasks[i][1]}")
+                break
+            else:
+                print("no task found")
+    
+    elif choice==5:
+        priority_order={"HIGH":1,"MED":2,"LOW":3}
+        tasks.sort(key= lambda x:priority_order[x[1]])
+        print(tasks)
+
+    elif choice==6:
+        break
+    else:
+        print("invalid choie")
+
+
+

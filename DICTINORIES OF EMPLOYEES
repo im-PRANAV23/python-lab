@@ -1,0 +1,14 @@
+Employee={}
+
+n=int(input("ENTER NUMBER OF RECORDS TO ENTER:"))
+
+for i in range(n):
+    name=input("ENTER YOUR NAME:")
+    designation=input("ENTER YOUR DESIGNATION:")
+    salary=int(input("ENTER YOUR SALARY:"))
+    Employee[name]={"designation":[designation],"salary":[salary]}
+
+print("\nEMPLOYEE RECORDS")
+for name, details in Employee.items():
+    print(f"name : {name},designation :{details['designation']},salary : {details['salary']}")
+   

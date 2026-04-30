@@ -1,0 +1,10 @@
+def factorial_recursion(n):
+    if n<0:
+        return "factorial not defined for negative numbers"
+    elif n==0 or n==1 :
+        return 1
+    else:
+        return n*factorial_recursion(n-1)
+    
+num = int(input("enter a number of factorial to calculate: "))
+print(f"factorial of {num} is : {factorial_recursion(num)}")

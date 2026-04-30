@@ -1,0 +1,30 @@
+import math
+
+def calculate_area():
+    print("choose area to calcullate:\n1.circle\n2.rectangle\n3.triangle")
+
+    choice = int(input("enter your choice"))
+
+    if choice==1:
+        radius=int(input("enter the radius"))
+        area=math.pi*radius**2
+        print(f"area of circle with radius {radius} is {area:.2f}")
+
+    elif choice==2:
+        length=int(input("enter length of rectangle"))
+        breadth=int(input("enter breadth of rectangle"))
+        area=length*breadth
+        print(f"area of rectangle with length {length} & breadth {breadth} is {area:.2f}")
+
+    elif choice==3:
+        base=int(input("enter base of triangle"))
+        height=int(input("enter height of triangle"))
+        area=0.5*base*height
+        print(f"area of triangle with base{base} & height{height} is {area:.2f}")
+        
+    
+    else:
+        print("invalid choice")
+
+
+calculate_area()

@@ -1,0 +1,24 @@
+cet_students={"PRANAV","PARAS","PARTH","RAHUL"}
+jee_students={"PRANAV","PARAS","ARYAN","HARDIK"}
+neet_students={"RAHUL","PARTH","RISHABH","SOHAM"}
+
+all_students=cet_students|jee_students|neet_students
+print(f"\nSTUDENTS ENROLLED ATLEAST IN ONE EXAM: {all_students}")
+
+cet_jee_students=cet_students&jee_students
+print(f"\nSTUDENTS ENROLLED IN CET AND JEE EXAMS: {cet_jee_students}")
+
+cet_neet_students=cet_students&neet_students
+print(f"\nSTUDENTS ENROLLED IN CET AND NEET EXAMS: {cet_neet_students}")
+
+cet_notjee_students=cet_students-jee_students
+print(f"STUDENTS ENROLLED IN CET BUT NOT IN JEE: {cet_notjee_students}")
+
+cetORneet_students=cet_students^neet_students
+print(f"STUDENTS EITHER ENROLLED IN CET OR NEET BUT NOT IN BOTH: {cetORneet_students}")
+
+student_name=input("ENTER NAME OF STUDENT: ")
+if student_name in all_students:
+    print(f"{student_name} HAS ENROLLED IN ATLEAST ONE EXAM")
+else:
+    print(f"STUDENT HASN'T ENROLLED IN ANY OF THE EXAM")
